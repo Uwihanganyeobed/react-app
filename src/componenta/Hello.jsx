@@ -1,19 +1,20 @@
-import React from 'react'
+import React from "react";
+import Welcome from "./Welcome";
 
 export default function Hello() {
-
-    const person = {
-        name: "John",
-        age: 30,
-        city: "New York"
-    };
-
+  const names = [];
+  //props
   return (
     <div>
-        <h1>Person Data</h1>
-        <p>{person.name}</p>
-        <p>{person.age}</p>
-        <p>{person.city}</p>
+      {names.length == 0 ? (
+        <p>No names available</p>
+      ) : (
+        names.map((name, index) => (
+          <ul key={index}>
+            <li>{name}</li>
+          </ul>
+        ))
+      )}
     </div>
-  )
+  );
 }

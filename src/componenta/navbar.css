@@ -1,0 +1,22 @@
+.navbar{
+    background-color: green;
+    display: flex;
+    padding: 10px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+img{
+    width: 70px;
+    border-radius: 1rem;
+}
+.navlinks{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+.navlinks a{
+    color: white;
+}
